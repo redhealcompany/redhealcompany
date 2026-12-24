@@ -15,19 +15,19 @@ REDHEAL COMPANY pursues two lines of business: the **investment automation** bus
 | REDHEAL AI Platform | Assistant-type AI for individuals (REDHEAL PERSONAL) and executives (REDHEAL BUSINESS). Independent of the REDH token and of the trading services. | Beta development |
 
 <!-- DAILY_RECORD:START -->
-## Latest Daily Record — US session 2026-12-23
+## Latest Daily Record — Korea 2026-12-24
 
-<p align="center"><img src="records/cards/card_us_20261223.png" alt="US session 2026-12-23" width="720"></p>
+<p align="center"><img src="records/cards/card_20261224.png" alt="Korea 2026-12-24" width="720"></p>
 
 ```text
-REDHEAL Auto-Trading US | Session Dec 23, 2026
-No trades closed (entry conditions not met)
-Indices S&P 500 +0.40% | NASDAQ +0.05%
-· 10-year Treasury yield rises to 5.02% as inflation remains eleva
+REDHEAL Auto-Trading | Dec 24, 2026
+No trades closed today (entry conditions not met)
+Indices KOSPI +0.44% | S&P 500 +0.82%
+· [마감시황]코스피, 미·중 무역휴전 연장에 0.44% 상승…코스닥은 하락
 Not investment advice. redheal.io
 ```
 
-[View on X](https://x.com/RedhealOfficial/status/2135850459105816795) · [All records](records/)
+[View on X](https://x.com/RedhealOfficial/status/2136000196605854011) · [All records](records/)
 <!-- DAILY_RECORD:END -->
 
 Every trading day we publish the actual results of our auto-trading system — the same post that goes to [X (@RedhealOfficial)](https://x.com/RedhealOfficial) and our Telegram channel [Redheal Official Chat](https://t.me/redheal_official_chat) and [Discord](https://discord.gg/8XzM9P5Jz), where the morning market briefing and real-time entry/exit signals are also posted. All records are archived in [`records/`](records/). Actual records, not backtests. Not investment advice, no guaranteed returns.
