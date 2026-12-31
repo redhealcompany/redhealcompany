@@ -15,19 +15,19 @@ REDHEAL COMPANY pursues two lines of business: the **investment automation** bus
 | REDHEAL AI Platform | Assistant-type AI for individuals (REDHEAL PERSONAL) and executives (REDHEAL BUSINESS). Independent of the REDH token and of the trading services. | Beta development |
 
 <!-- DAILY_RECORD:START -->
-## Latest Daily Record — US session 2026-12-30
+## Latest Daily Record — US session 2026-12-31
 
-<p align="center"><img src="records/cards/card_us_20261230.png" alt="US session 2026-12-30" width="720"></p>
+<p align="center"><img src="records/cards/card_us_20261231.png" alt="US session 2026-12-31" width="720"></p>
 
 ```text
-REDHEAL Auto-Trading US | Session Dec 30, 2026
+REDHEAL Auto-Trading US | Session Dec 31, 2026
 No trades closed (entry conditions not met)
-Indices S&P 500 -0.84% | NASDAQ -0.83%
-· Short-term Treasury yields inch lower as investors assess Fed mi
+Indices S&P 500 -0.90% | NASDAQ -0.96%
+· 2027 housing market forecast: Mortgage rates, home prices and th
 Not investment advice. redheal.io
 ```
 
-[View on X](https://x.com/RedhealOfficial/status/2138387172197826582) · [All records](records/)
+[View on X](https://x.com/RedhealOfficial/status/2138749560981950627) · [All records](records/)
 <!-- DAILY_RECORD:END -->
 
 Every trading day we publish the actual results of our auto-trading system — the same post that goes to [X (@RedhealOfficial)](https://x.com/RedhealOfficial) and our Telegram channel [Redheal Official Chat](https://t.me/redheal_official_chat) and [Discord](https://discord.gg/8XzM9P5Jz), where the morning market briefing and real-time entry/exit signals are also posted. All records are archived in [`records/`](records/). Actual records, not backtests. Not investment advice, no guaranteed returns.
